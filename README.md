@@ -1,16 +1,95 @@
-# React + Vite
+#  Finance Dashboard UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern fintech-style dashboard built using React and Tailwind CSS to help users track financial activity, analyze spending patterns, and manage transactions efficiently.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
+👉 https://finance-dashboard-three-kohl.vercel.app/
 
-## React Compiler
+## 📦 GitHub Repository
+👉 https://github.com/Coder-Pratyasha/Finance-dashboard  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📊 Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project is a frontend-only financial dashboard designed to simulate how users can:
+
+- Monitor their balance, income, and expenses  
+- Analyze spending trends  
+- Manage transactions  
+- Gain useful financial insights  
+
+The focus is on clean UI, intuitive UX, and proper state management.
+
+---
+
+## ✨ Features
+
+### 📌 Dashboard Overview
+- Summary cards (Balance, Income, Expenses)
+- Balance trend chart (time-based visualization)
+- Spending breakdown (category-wise pie chart)
+
+---
+
+### 📋 Transactions Management
+- View all transactions
+- Add, edit, and delete transactions (Admin only)
+- Search by category
+- Filter by type (Income / Expense)
+
+---
+
+### 👤 Role-Based UI
+- Viewer → Can only view data  
+- Admin → Can add, edit, and delete transactions  
+- Role switching via dropdown (frontend simulation)
+
+---
+
+### 💡 Insights Section
+- Highest spending category  
+- Monthly comparison (increase/decrease)  
+- Smart observations based on data  
+
+---
+
+### 📤 Export Features
+- Export transactions as:
+  - CSV  
+  - JSON  
+
+---
+
+### 🌙 UI / UX Enhancements
+- Dark mode (default) with fintech-style background  
+- Light mode support  
+- Glassmorphism UI  
+- Gradient + grid background in dark mode  
+- Smooth animations and transitions  
+- Responsive design (mobile + desktop)
+
+---
+
+### 💾 Data Persistence
+- Transactions stored in localStorage  
+- Dark mode preference saved  
+
+---
+
+## 🛠️ Tech Stack
+
+- React (Vite)
+- Tailwind CSS
+- Recharts (for charts)
+- Context API (state management)
+
+---
+
+## ⚙️ Setup Instructions
+
+```bash
+npm install
+npm run dev
